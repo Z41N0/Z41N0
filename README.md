@@ -55,11 +55,9 @@ Also here: [Neon Virus](https://github.com/Z41N0/neon-virus), a neon Snake game,
 
 ## What I use
 
-| | |
-| :-- | :-- |
-| Languages | C++, C#, GDScript, JavaScript |
-| Engines and libraries | Godot, MonoGame, SFML, raylib |
-| Art | Aseprite, Blender |
+- **Languages:** C++, C#, GDScript, JavaScript
+- **Engines and libraries:** Godot, MonoGame, SFML, raylib
+- **Art:** Aseprite, Blender
 
 ## Found a bug?
 
