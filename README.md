@@ -4,7 +4,7 @@
 
 I make small games. All of them are free. You can play them in your browser or download them for Windows.
 
-**[Play them on itch.io](https://z41n0.itch.io)**
+**[Play them on itch.io](https://z41n0.itch.io)** · **[See my portfolio](https://z41n0.pages.dev)**
 
 ## Games
 
