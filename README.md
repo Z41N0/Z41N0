@@ -46,7 +46,7 @@ I make small games. All of them are free. You can play them in your browser or d
       <a href="https://z41n0.itch.io/paddle-polygon"><img src="https://img.itch.zone/aW1nLzM0MjIyNTE0LnBuZw==/original/TwM6K0.png" alt="Paddle Polygon"></a><br>
       <b>Paddle Polygon</b><br>
       Online Pong for 2 to 10 players on a court that shrinks with every knockout.<br>
-      <a href="https://z41n0.itch.io/paddle-polygon">Play</a> · <a href="https://github.com/Z41N0/paddle-polygon">Code</a>
+      <a href="https://z41n0.itch.io/paddle-polygon">Play</a>
     </td>
   </tr>
 </table>
